@@ -10,6 +10,8 @@ BookWorm is a SwiftUI reading companion app that turns reading time into a rewar
 - Library for logging books and rating them
 - Local app state for the active session, including timer progress
 
+<img width="645" height="1398" alt="Screenshot 2026-11-23 at 4 34 15 PM" src="https://github.com/user-attachments/assets/5ad67dad-dfa3-439b-b729-addd616fb06d" />
+
 ## Built With
 - Swift
 - SwiftUI
@@ -18,24 +20,17 @@ BookWorm is a SwiftUI reading companion app that turns reading time into a rewar
 - Custom, hand-drawn image assets and Gaegu fonts
 
 ## Requirements
-- macOS with a current version of Xcode installed
-- An iPhone or iPad simulator, or a connected device supported by the project target
-- Will soon be available on the Apple app-store
+- an iOS device
 
 No third-party packages or external services are required.
 
 ## Run the App
-1. Open `bookWorm.xcodeproj` in Xcode.
-2. Select the **bookWorm** scheme.
-3. Choose an iOS Simulator or a connected device from the run destination menu.
-4. Press **Run** (⌘R).
-5. Complete the first-launch setup to begin using the app.
-
-To restart the onboarding flow while developing, remove the app from the simulator or reset the simulator's app data. This clears the `hasCompletedSetUp` value stored by the app.
+1. Click on the Testflight link
+2. If you do not already have Testflight, download it and then download the app
 
 ## Using BookWorm
 1. Choose and name a worm during setup, then answer the reading-habit questions.
-2. Tap the timer in the room to start, pause, reset, or finish a reading session.
+2. Tap the timer in the room(the clock) to start, pause, reset, or finish a reading session.
 3. When a session ends, BookWorm converts whole minutes read into apples.
 4. Open **Store** to buy items with apples.
 5. Open the worm profile/inventory to place purchased items in the room.
